@@ -1,0 +1,14 @@
+numpy
+pandas
+xarray
+netCDF4
+scipy
+scikit-learn
+statsmodels
+matplotlib
+seaborn
+cartopy
+geopandas
+shapely
+joblib
+threadpoolctl

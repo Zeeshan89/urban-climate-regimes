@@ -1,0 +1,10 @@
+*.nc
+*.npy
+*.csv
+*.pdf
+*.png
+cache_city_year_doy/
+figures/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
